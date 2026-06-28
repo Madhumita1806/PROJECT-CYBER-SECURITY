@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methodology - Network Intrusion Detection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-alt"></i> Network Intrusion Detection
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="methodology.html">Methodology</a></li>
+                    <li class="nav-item"><a class="nav-link" href="findings.html">Findings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="references.html">References</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Title -->
+    <section class="hero-section text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">
+                <i class="fas fa-cogs"></i> Methodology
+            </h1>
+            <p class="lead">Installation, setup, and analysis process</p>
+        </div>
+    </section>
+
+    <!-- Installation & Setup -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-download"></i> Installation & Setup
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card shadow-lg">
+                        <div class="card-body p-4">
+                            <div class="row">
+                                <div class="col-md-4 mb-3">
+                                    <div class="step-box">
+                                        <div class="step-number">1</div>
+                                        <h6>Download</h6>
+                                        <p class="small">Go to browser and visit <strong>https://www.wireshark.org/download.html</strong></p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="step-box">
+                                        <div class="step-number">2</div>
+                                        <h6>Select Installer</h6>
+                                        <p class="small">Click on <strong>Windows x64 installer</strong> and download</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="step-box">
+                                        <div class="step-number">3</div>
+                                        <h6>Install</h6>
+                                        <p class="small">Run the installer and accept all folder/file access permissions</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analysis Process -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-search"></i> Analysis Process
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card shadow-lg">
+                        <div class="card-body p-4">
+                            <ol class="custom-list">
+                                <li class="mb-4">
+                                    <strong>Download PCAP Files:</strong>
+                                    <p class="ms-3 mb-0">Obtain network traffic capture files from automated capture repositories like "Index of /download/automated/captures"</p>
+                                </li>
+                                <li class="mb-4">
+                                    <strong>Load Files in Wireshark:</strong>
+                                    <p class="ms-3 mb-0">Import PCAP files into Wireshark for packet analysis</p>
+                                </li>
+                                <li class="mb-4">
+                                    <strong>Apply IP Address Filters:</strong>
+                                    <p class="ms-3 mb-0">Use filter <code>ip.addr == x.x.x.x</code> to identify malicious IP addresses</p>
+                                </li>
+                                <li class="mb-4">
+                                    <strong>Detect Network Threats:</strong>
+                                    <p class="ms-3 mb-0">Search for suspicious ports using <code>tcp.port == 23</code> (Telnet traffic)</p>
+                                </li>
+                                <li>
+                                    <strong>Document Findings:</strong>
+                                    <p class="ms-3 mb-0">Record and analyze all suspicious traffic patterns and anomalies</p>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Wireshark Filters -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-filter"></i> Important Wireshark Filters
+            </h2>
+            <div class="row">
+                <div class="col-lg-11 mx-auto">
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th><i class="fas fa-filter"></i> Filter Syntax</th>
+                                    <th><i class="fas fa-info-circle"></i> Purpose</th>
+                                    <th><i class="fas fa-lightbulb"></i> Use Case</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><code>ip.addr == x.x.x.x</code></td>
+                                    <td>Find traffic from specific IP address</td>
+                                    <td>Identify suspicious sources</td>
+                                </tr>
+                                <tr>
+                                    <td><code>tcp.port == 23</code></td>
+                                    <td>Detect Telnet traffic (suspicious)</td>
+                                    <td>Find insecure connections</td>
+                                </tr>
+                                <tr>
+                                    <td><code>tcp.flags.syn == 1</code></td>
+                                    <td>Identify TCP SYN packets</td>
+                                    <td>Detect connection attempts</td>
+                                </tr>
+                                <tr>
+                                    <td><code>icmp</code></td>
+                                    <td>Show ICMP packets (ping requests)</td>
+                                    <td>Find reconnaissance activity</td>
+                                </tr>
+                                <tr>
+                                    <td><code>dns.qry.name contains "malware"</code></td>
+                                    <td>Find suspicious DNS queries</td>
+                                    <td>Detect command & control</td>
+                                </tr>
+                                <tr>
+                                    <td><code>http.request.method == "POST"</code></td>
+                                    <td>Detect POST requests</td>
+                                    <td>Find data exfiltration</td>
+                                </tr>
+                                <tr>
+                                    <td><code>tcp.flags.reset == 1</code></td>
+                                    <td>Show TCP reset packets</td>
+                                    <td>Find connection resets</td>
+                                </tr>
+                                <tr>
+                                    <td><code>ip.src == 192.168.1.0/24</code></td>
+                                    <td>Filter by subnet</td>
+                                    <td>Analyze internal traffic</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applying Filters -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-wrench"></i> Applying Filters & Remediation
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card shadow-lg">
+                        <div class="card-header bg-info text-white">
+                            <h5 class="mb-0">When Malicious IP or Telnet Traffic is Found</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <h6 class="mb-3"><i class="fas fa-shield-alt"></i> Blocking Malicious IP Addresses through Windows Firewall</h6>
+                            <ol class="custom-list">
+                                <li class="mb-2">Open Windows Firewall and enter Advanced Settings</li>
+                                <li class="mb-2">Create a New Rule</li>
+                                <li class="mb-2">Select Rule Type and Specific Protocol</li>
+                                <li class="mb-2">Enter the IP Address to Block</li>
+                                <li>Block the Connection and Name Your Rule</li>
+                            </ol>
+                            <div class="alert alert-warning mt-3" role="alert">
+                                <i class="fas fa-exclamation-triangle"></i> <strong>Important:</strong> 
+                                After applying filters with zero traffic or errors, document all findings for future reference
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h6><i class="fas fa-university"></i> CIRF</h6>
+                    <p class="small">
+                        Computational Intelligence Research Foundation<br>
+                        Excellence in Innovation
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <h6><i class="fas fa-calendar"></i> Project Info</h6>
+                    <p class="small mb-0">
+                        <strong>Duration:</strong> Feb 5-20, 2025<br>
+                        <strong>Focus:</strong> Network Security & Intrusion Detection
+                    </p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center small">
+                <p class="mb-0">&copy; 2025 Network Intrusion Detection Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

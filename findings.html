@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Findings - Network Intrusion Detection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-alt"></i> Network Intrusion Detection
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="methodology.html">Methodology</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="findings.html">Findings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="references.html">References</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Title -->
+    <section class="hero-section text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">
+                <i class="fas fa-chart-bar"></i> Key Findings
+            </h1>
+            <p class="lead">Insights, challenges, limitations, and tool integration</p>
+        </div>
+    </section>
+
+    <!-- Key Findings -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-lightbulb"></i> Key Findings & Insights
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-header bg-success text-white">
+                                    <h5 class="mb-0"><i class="fas fa-check"></i> Malicious Activity Detection</h5>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-3">
+                                            <strong><i class="fas fa-check-circle text-success"></i> Suspicious Traffic Patterns:</strong> 
+                                            <br><small>Abnormal data transfers or unusual port access indicate intrusions</small>
+                                        </li>
+                                        <li class="mb-3">
+                                            <strong><i class="fas fa-check-circle text-success"></i> Known Attack Signatures:</strong>
+                                            <br><small>Recognized malware and exploit patterns in packet data</small>
+                                        </li>
+                                        <li>
+                                            <strong><i class="fas fa-check-circle text-success"></i> Protocol Anomalies:</strong>
+                                            <br><small>Unexpected protocol behavior or misuse detection</small>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-header bg-warning text-dark">
+                                    <h5 class="mb-0"><i class="fas fa-exclamation-triangle"></i> Common Threats Identified</h5>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-3">
+                                            <strong><i class="fas fa-exclamation-circle text-warning"></i> DoS/DDoS Attacks:</strong>
+                                            <br><small>Overwhelming traffic floods from multiple sources</small>
+                                        </li>
+                                        <li class="mb-3">
+                                            <strong><i class="fas fa-exclamation-circle text-warning"></i> MITM Attacks:</strong>
+                                            <br><small>Man-in-the-Middle session hijacking attempts</small>
+                                        </li>
+                                        <li>
+                                            <strong><i class="fas fa-exclamation-circle text-warning"></i> Port Scanning:</strong>
+                                            <br><small>Reconnaissance activity on network ports</small>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges & Limitations -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-exclamation-circle"></i> Challenges & Limitations
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="card shadow-sm border-danger h-100">
+                                <div class="card-header bg-danger text-white">
+                                    <h5 class="mb-0"><i class="fas fa-clock"></i> Limited Real-Time Detection</h5>
+                                </div>
+                                <div class="card-body">
+                                    <p class="mb-2">
+                                        <strong>Challenge:</strong> Wireshark is primarily designed for <strong>post-capture analysis</strong>, 
+                                        not real-time intrusion detection.
+                                    </p>
+                                    <p>
+                                        <strong>Limitation:</strong> For active defense against DDoS or MITM attacks, specialized IDS like SNORT is needed. 
+                                        Wireshark would only be useful for post-event analysis, leaving a gap in active defense.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card shadow-sm border-danger h-100">
+                                <div class="card-header bg-danger text-white">
+                                    <h5 class="mb-0"><i class="fas fa-database"></i> High Volume of Data</h5>
+                                </div>
+                                <div class="card-body">
+                                    <p class="mb-2">
+                                        <strong>Challenge:</strong> In a busy network, Wireshark can capture an overwhelming amount of data. 
+                                        Analyzing every packet in real-time can be daunting.
+                                    </p>
+                                    <p>
+                                        <strong>Limitation:</strong> It becomes difficult to sift through gigabytes of network data manually, 
+                                        which can lead to potential intrusions being missed.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integration with Other Tools -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-link"></i> Integration with Other Tools
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card shadow-lg">
+                        <div class="card-body p-4">
+                            <p class="lead mb-4">
+                                The combination of <strong>Wireshark</strong> with other security tools enhances threat detection capabilities:
+                            </p>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="card shadow-sm mb-3">
+                                        <div class="card-header bg-info text-white">
+                                            <h6 class="mb-0"><i class="fas fa-microscope"></i> Wireshark</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <ul class="list-unstyled">
+                                                <li class="mb-2"><i class="fas fa-arrow-right text-info"></i> Detailed packet analysis</li>
+                                                <li class="mb-2"><i class="fas fa-arrow-right text-info"></i> Visual traffic representation</li>
+                                                <li><i class="fas fa-arrow-right text-info"></i> Protocol-level inspection</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card shadow-sm mb-3">
+                                        <div class="card-header bg-danger text-white">
+                                            <h6 class="mb-0"><i class="fas fa-shield-alt"></i> SNORT (IDS)</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <ul class="list-unstyled">
+                                                <li class="mb-2"><i class="fas fa-arrow-right text-danger"></i> Real-time detection</li>
+                                                <li class="mb-2"><i class="fas fa-arrow-right text-danger"></i> Automated alerting</li>
+                                                <li><i class="fas fa-arrow-right text-danger"></i> Rule-based detection</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="alert alert-info mt-3" role="alert">
+                                <i class="fas fa-lightbulb"></i> <strong>Best Practice:</strong> Use Wireshark for detailed post-event forensics 
+                                and combine with SNORT for real-time threat detection and prevention.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cyber Laws -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-gavel"></i> Cyber Laws & Punishments
+            </h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow-lg border-warning">
+                        <div class="card-header bg-warning">
+                            <h5 class="mb-0">Section 66F of IT Act, 2000 (India)</h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="lead mb-3">
+                                <strong>Computer Resource Damage:</strong> Punishes deliberate attacks that disrupt a network or service
+                            </p>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="card bg-light">
+                                        <div class="card-body text-center">
+                                            <h6 class="text-danger"><i class="fas fa-lock"></i> Imprisonment</h6>
+                                            <p class="lead mb-0"><strong>Up to 10 years</strong></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card bg-light">
+                                        <div class="card-body text-center">
+                                            <h6 class="text-danger"><i class="fas fa-money-bill-wave"></i> Fine</h6>
+                                            <p class="lead mb-0"><strong>Up to ₹1 Crore</strong></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-lightbulb"></i> Conclusion
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card shadow-lg">
+                        <div class="card-body p-4">
+                            <p class="text-justify mb-3">
+                                Wireshark serves as a powerful tool for capturing and analyzing network traffic, offering invaluable insights 
+                                into the flow of data across a network. Throughout this project, we have demonstrated how Wireshark can be 
+                                utilized to monitor network packets and identify potential network intrusions such as DoS, DDoS, and other 
+                                malicious activities.
+                            </p>
+                            <p class="text-justify mb-3">
+                                While Wireshark excels in packet-level analysis and visualizing network traffic, it has limitations when it 
+                                comes to real-time intrusion detection and handling encrypted traffic. The combination of Wireshark with other 
+                                tools, like SNORT, enhances the ability to detect and respond to network threats more effectively.
+                            </p>
+                            <div class="alert alert-success" role="alert">
+                                <strong><i class="fas fa-check-circle"></i> Key Takeaway:</strong>
+                                <p class="mb-0 mt-2">
+                                    For comprehensive network security, use Wireshark for detailed post-event analysis and forensics, 
+                                    combined with IDS systems like SNORT for real-time threat detection and prevention.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h6><i class="fas fa-university"></i> CIRF</h6>
+                    <p class="small">
+                        Computational Intelligence Research Foundation<br>
+                        Excellence in Innovation
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <h6><i class="fas fa-calendar"></i> Project Info</h6>
+                    <p class="small mb-0">
+                        <strong>Duration:</strong> Feb 5-20, 2025<br>
+                        <strong>Focus:</strong> Network Security & Intrusion Detection
+                    </p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center small">
+                <p class="mb-0">&copy; 2025 Network Intrusion Detection Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
